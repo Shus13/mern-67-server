@@ -61,13 +61,12 @@ export default class AuthController {
       next(exception);
     }
   };
-  getMyProfile = (req: Request, res: Response, next: NextFunction) => {
+  getMyProfile = (req: Request, res: Response, _: NextFunction) => {
     res.json({
       result: req.loggedInUser,
       message: "Your Profile.",
     })
   };
-  
   logout = (_: Request, res: Response, next: NextFunction) => {
     try {
       res.json({

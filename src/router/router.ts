@@ -10,8 +10,8 @@ const router: Router = Router()
 router.use('/', TestRouter)
 router.use('/auth', authRouter)
 router.use('/user', userRouter)
-router.use('/banner', BannerRouter)
 router.use('/category', CategoryRouter)
+router.use('/banner', BannerRouter)
 
 
 
