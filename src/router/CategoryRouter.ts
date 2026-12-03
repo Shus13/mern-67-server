@@ -16,7 +16,8 @@ const CategoryCtrl = new CategoryController()
 
 // private
 CategoryRouter.post('/',Auth([UserRole.ADMIN]), uploader({dir: "/categories"}).single('image'),BodyValidator(CreateCategorySchema), CategoryCtrl.createCategory)
-// CategoryRouter.get('/', CategoryCtrl.getCategories)
+CategoryRouter.get('/',Auth([UserRole.ADMIN]), CategoryCtrl.getAllCategories)
+
 // CategoryRouter.get('/:categoryId', CategoryCtrl.getSingleCategory)
 // CategoryRouter.put('/:categoryId', CategoryCtrl.editCategory)
 // CategoryRouter.delete('/:categoryId', CategoryCtrl.deleteCategory)
